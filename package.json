@@ -1,15 +1,11 @@
 {
   "name": "sample-express",
   "version": "1.0.0",
-  "description": "",
+  "description": "sample express server",
   "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "type": "module",
   "dependencies": {
-    "express": "^4.22.3"
+    "express": "^4.22.3",
+    "node-fetch": "^3.3.2"
   }
 }
